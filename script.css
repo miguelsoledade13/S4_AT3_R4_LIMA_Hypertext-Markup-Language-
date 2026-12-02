@@ -1,0 +1,68 @@
+/* Reset básico e definição de fonte legível */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #111317;
+    color: #f4f6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+/* Cabeçalho de destaque */
+header {
+    background-color: #d92b2b;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+/* Títulos de seção */
+h2 {
+    color: #ff6b6b;
+}
+
+/* Cartões de produto com flexibilidade para telas variadas */
+.card-produto {
+    border: 1px solid #2e3540;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.card-produto img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 10px;
+}
+
+.preco {
+    font-weight: bold;
+    color: #7ee787;
+}
+
+/* Listas e glossário */
+dl dt {
+    font-weight: bold;
+    color: #ffd166;
+    margin-top: 8px;
+}
+
+dl dd {
+    margin-left: 16px;
+}
+
+/* Tabela técnica: fundo, bordas, cabeçalho e legibilidade */
+#tabela-tecnica table {
+    color: #f4f6f8;
+    border-collapse: separate;
+    border-color: #4a5568;
+}
+
+/* Rodapé */
+footer {
+    color: #f5ecec;
+}
